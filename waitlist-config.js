@@ -12,7 +12,7 @@ window.LIMPIAPP_CONFIG = {
   waitlistProvider: 'apps-script',
 
   // URL de la aplicación web de Google Apps Script (ver apps-script/Code.gs)
-  appsScriptUrl: 'https://script.google.com/macros/s/AKfycbxFL9Ggmj67…/exec',
+  appsScriptUrl: 'https://script.google.com/macros/s/AKfycbxFL9Ggmj67X28C7FBRsnTZkkt7u0gPYE9xp2i8XBmJNeAtDm1MF2Lm2ulU2lBXkupd/exec',
 
   // Solo si waitlistProvider === 'firestore'
   firestore: {
